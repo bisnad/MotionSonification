@@ -1,5 +1,20 @@
-/Motion2AudioTransformer/motion_audio_transformer_vae_vocos/common/__pycache__
-/Motion2AudioTransformer/motion_audio_transformer_vae_vocos_interactive/common/__pycache__
-/AudioTransform/vae_vocos_interactive/.ipynb_checkpoints
-/Motion2Audio/motion_audio_transformer_vae_vocos/common/__pycache__
-/Motion2Audio/motion_audio_transformer_vae_vocos_interactive/common/__pycache__
+# Apple Desktop Services Store
+.DS_Store
+
+# Compiled Python files (any folder)
+*.pyc
+
+# Backup files (any folder)
+*.bak
+
+# Python bytecode cache folders (any folder)
+__pycache__/
+
+# Spyder project folders (any folder)
+.spyproject/
+
+# Visual Studio project folders (any folder)
+.vs/
+
+# Virtual environments (any folder)
+.venv/
