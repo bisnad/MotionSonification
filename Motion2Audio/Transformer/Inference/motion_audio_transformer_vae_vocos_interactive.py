@@ -55,8 +55,13 @@ from PyQt5 import QtWidgets, QtCore
 # -------------------------------------------------------
 
 # compute device
-device = 'cuda' if torch.cuda.is_available() else 'cpu'
-print(f'using {device} device')
+if torch.cuda.is_available():
+    device = torch.device("cuda")
+elif torch.backends.mps.is_available():
+    device = torch.device("mps")
+else:
+    device = torch.device("cpu")
+print(f"Using {device} device")
 
 # working directory of the training script (contains results/stat and results/weights)
 
